@@ -12,4 +12,8 @@ A jar file can be created by running
 ant jar 
 ``` 
 
+For a full list of build targets, enter 
+``` 
+ant -p build.xml
+```
 
