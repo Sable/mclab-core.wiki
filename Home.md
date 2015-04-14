@@ -1,1 +1,1 @@
-Welcome to the mclab-core wiki! The wiki contains instructions on installation, usage, extending the framework and getting help. We will also be adding tutorials so that using McLab will be a piece of cake. 
+Welcome to the mclab-core wiki! The wiki contains instructions on installation, usage, extending the framework and getting help. We will also be adding tutorials so that using McLab will be a piece of cake. Feel free to email us at mclab@sable.mcgill.ca  for any questions or bug fixes.  
