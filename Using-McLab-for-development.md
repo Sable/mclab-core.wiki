@@ -1,3 +1,5 @@
+Mclab is developed to provide infrastructure to develop various compiler tools for MATLAB. All the tools developed in the Sable lab for MATLAB reuse parts of McLab. Examples of the tools that can be developed using Mclab include static backends for languages such as Fortran, a MATLAB interpreter using the McLab lexer and parser and implementing Aspect oriented programming for MATLAB. The following sections will explain how McLab can be used for tool development. 
+###Implementing a static backend
 McLab provides various analyses and transformations designed to make the job of writing a static backend for Matlab easier. Three backends have already been implemented by students at the Sable lab and are listed below. 
 * [Mc2For](https://github.com/Sable/Mc2For) : A Fortran backend. 
 * [MiX10](https://github.com/Sable/MiX10) :  A backend for IBM's X10 language. 
