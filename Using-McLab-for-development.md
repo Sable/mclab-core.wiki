@@ -12,3 +12,24 @@ The existing backend implementations also use analyses implemented using the [Mc
 The Tamer analyses mentioned above are all part of the BasicTamerTool. This section describes how the BasicTamerTool can be used to generate a callgraph of the MATLAB program and perform the analyses. In order to generate the callgraph, the tool requires two input parameters : 
  * The types, shape and complexity(whether the variable is complex or real) of the input parameters of the entry point function passed as a String array.  
 * A FileEnviroment object of the entry point function. 
+
+The FileEnvironment object is in turn created using a GenericFile object which takes the input file of the entry point function. Following is an example of the same. 
+``` Java
+String fileIn = fileDir + "/" + fileName;
+File file = new File(fileIn);
+GenericFile gFile = GenericFile.create(file.getAbsolutePath());
+FileEnvironment env = new FileEnvironment(gFile);
+```
+Next the callgraph needs to be generated and the analysis need to be performed.  
+``` Java
+ValueAnalysis<AggrValue<BasicMatrixValue>> analysis = BasicTamerTool
+				.analyze(inputArgs, env);
+```
+The analysis information can be accessed invoking the following method
+```Java
+analysis.getNodeList().get(index).getAnalysis();
+```
+The AST node for the function can be accessed using the following method. 
+```Java
+StaticFunction function = analysis.getNodeList.get(i).getAst();
+```
