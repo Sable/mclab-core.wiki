@@ -58,3 +58,4 @@ public void caseASTNode(ASTNode node) {
     }
 }
 ```
+Tree traversal can also be implemented similarly  by extending the[ NatlabAbstractNodeCaseHandler](https://github.com/Sable/mclab-core/blob/master/languages/Natlab/src/nodecases/natlab/NatlabAbstractNodeCaseHandler.java).
