@@ -99,3 +99,5 @@ In case of functions, we analyse the input parameters, function body and the nes
     }
 ```
 For the global statement, we analyse use the `getNames` method to fetch all the names and add them to the currentSet and the fullSet.
+
+You can find the full code for this analysis [here](https://github.com/Sable/mclab-core/blob/master/languages/Natlab/src/natlab/toolkits/analysis/core/NameCollector.java)
