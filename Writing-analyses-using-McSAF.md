@@ -4,7 +4,7 @@ The analysis for collecting the names is fairly straightforward. We do not requi
 ```Java
 public class NameCollector extends AbstractDepthFirstAnalysis<Set<Name>> 
 ```
-We call our analysis class NameCollector. AbstractDepthFirstAnalysis uses generics to define the type of the data structures used to hold the information collected from the analysis. In this case, we use a set of Name objects. The name class is a node of the McSAF AST. 
+We call our analysis class NameCollector. AbstractDepthFirstAnalysis uses generics to define the type of the data structures used to hold the information collected from the analysis. In this case, we use a set of `Name` objects. The `Name` class is a node of the McSAF AST. 
 
 Next we declare the class members that we need for the analysis.
 ```Java
