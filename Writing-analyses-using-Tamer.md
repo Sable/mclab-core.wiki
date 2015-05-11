@@ -13,3 +13,48 @@ public static boolean DEBUG = false;
 	private Map<String, Set<TIRNode>> fStartMap;
 	private LinkedList<TIRNode> fVisitedStmts;
 ```
+For block statements such as the `IfStmt`, `ForStmt` etc. the `currentInSet` is copied into the `currentOutSet`. 
+```Java
+public void caseTIRIfStmt(TIRIfStmt node) {
+		currentOutSet = copy(currentInSet);
+		setInOutSet(node);
+		fVisitedStmts.add(node);
+
+		caseIfStmt(node);
+
+		if (DEBUG)
+			printMapForNode(node);
+	}
+
+	@Override
+	public void caseTIRWhileStmt(TIRWhileStmt node) {
+		currentOutSet = copy(currentInSet);
+		setInOutSet(node);
+		fVisitedStmts.add(node);
+
+		caseWhileStmt(node);
+
+		if (DEBUG)
+			printMapForNode(node);
+	}
+
+	@Override
+	public void caseTIRForStmt(TIRForStmt node) {
+		currentOutSet = copy(currentInSet);
+		Set<String> definedVariablesNames = fVariableNameCollector
+				.getDefinedVariablesForNode(node);
+		populateOutSetWithDefinitionSitesForNode(definedVariablesNames,
+				currentOutSet, node);
+		setInOutSet(node);
+		fVisitedStmts.add(node);
+		// We need to make the for assign statement visible to the statements
+		// within the for loop
+		currentInSet.put(definedVariablesNames.iterator().next(),
+				Sets.<TIRNode> newHashSet(node));
+
+		caseForStmt(node);
+
+		if (DEBUG)
+			printMapForNode(node);
+	}
+```
