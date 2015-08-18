@@ -17,3 +17,11 @@ For a full list of build targets, enter
 ant -p build.xml
 ```
 
+
+**Prerequisite**
+
+[ANTLR](http://www.antlr3.org/): ANother Tool for Language Recognition
+```
+On Ubuntu:
+sudo apt-get install antlr3
+```
