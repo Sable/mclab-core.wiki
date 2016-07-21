@@ -8,5 +8,5 @@
 - Development
   + [McLab](Using-McLab-for-development) | [McSAF](Writing-analyses-using-McSAF) | [Tamer](Writing-analyses-using-Tamer)
 - Tamer
-  + [Introduction](Tamer/Introduction)
-  + [TameIR](Tamer/TameIR)
+  + [Introduction](Introduction)
+  + [TameIR](TameIR)

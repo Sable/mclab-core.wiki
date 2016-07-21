@@ -1,4 +1,3 @@
-## TameIR
 
 ### Control structures
 
