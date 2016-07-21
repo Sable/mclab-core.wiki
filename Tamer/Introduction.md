@@ -3,7 +3,7 @@
 
 An official introduction of Tamer can be found on the [McLab website](http://www.sable.mcgill.ca/mclab/projects/tamer/).
 
-### Which papers should read?
+### Which publications should we read?
 
 The original contributor is *Anton Dubrau*.  His publications about Tamer are listed below.
 
