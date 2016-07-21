@@ -1,10 +1,10 @@
 ##Table of Contents
 
-- [Home](Home.md)
-- [File structure](Displaying-structures-via-tree.md)
+- [Home](Home)
+- [File structure](Displaying-structures-via-tree)
 - Getting started
-  + [Installation](Installation.md)
-  + [Command line options](Command-line-options.md)
+  + [Installation](Installation)
+  + [Command line options](Command-line-options)
 - Development
-  + [McLab](Using-McLab-for-development.md) | [McSAF](Writing-analyses-using-McSAF.md) | [Tamer](Writing-analyses-using-Tamer.md)
+  + [McLab](Using-McLab-for-development) | [McSAF](Writing-analyses-using-McSAF) | [Tamer](Writing-analyses-using-Tamer)
 
