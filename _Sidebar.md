@@ -1,5 +1,3 @@
-#McLab Core
-
 ##Overview
 
 - [Home](Home.md)
@@ -12,6 +10,5 @@
 
 ## Development
 
-1. [McLab](Using-McLab-for-development.md): Using McLab for development
-1. [McSAF](Writing-analyses-using-McSAF.md): Writing analyses using McSAF
-1. [Tamer](Writing-analyses-using-Tamer.md): Writing analyses using Tamer
+- [McLab](Using-McLab-for-development.md) | [McSAF](Writing-analyses-using-McSAF.md) | [Tamer](Writing-analyses-using-Tamer.md)
+
